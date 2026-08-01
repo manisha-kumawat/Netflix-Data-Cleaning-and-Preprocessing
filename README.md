@@ -212,7 +212,7 @@ This project was completed as part of the **Data Science Internship Program at A
 
 **Manisha Kumawat**
 
-- GitHub: https://github.com/Manisha_Kumawat
+- GitHub: https://github.com/manisha-kumawat
 - LinkedIn: https://www.linkedin.com/in/kumawatmanishakhemraj
 
 ---
